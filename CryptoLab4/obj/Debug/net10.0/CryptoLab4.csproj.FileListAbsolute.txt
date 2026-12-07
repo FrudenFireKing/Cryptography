@@ -1,0 +1,15 @@
+F:\CryptC#\CryptoLab4\bin\Debug\net10.0\CryptoLab4.exe
+F:\CryptC#\CryptoLab4\bin\Debug\net10.0\CryptoLab4.deps.json
+F:\CryptC#\CryptoLab4\bin\Debug\net10.0\CryptoLab4.runtimeconfig.json
+F:\CryptC#\CryptoLab4\bin\Debug\net10.0\CryptoLab4.dll
+F:\CryptC#\CryptoLab4\bin\Debug\net10.0\CryptoLab4.pdb
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.GeneratedMSBuildEditorConfig.editorconfig
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.AssemblyInfoInputs.cache
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.AssemblyInfo.cs
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.csproj.CoreCompileInputs.cache
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.sourcelink.json
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.dll
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\refint\CryptoLab4.dll
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.pdb
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\CryptoLab4.genruntimeconfig.cache
+F:\CryptC#\CryptoLab4\obj\Debug\net10.0\ref\CryptoLab4.dll
